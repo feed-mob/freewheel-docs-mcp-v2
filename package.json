@@ -7,7 +7,7 @@
     "start": "node --experimental-sqlite dist/http.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0"
+    "@modelcontextprotocol/sdk": "^1.32.0"
   },
   "devDependencies": {
     "typescript": "^5.8.0",
